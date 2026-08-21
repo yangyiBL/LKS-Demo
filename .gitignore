@@ -1,0 +1,36 @@
+# =========================
+# Logs / lock files
+# =========================
+*.log
+*.lock
+
+# =========================
+# Keil build outputs
+# =========================
+**/Objects/
+**/Listings/
+
+*.o
+*.obj
+*.d
+*.crf
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+
+# =========================
+# Temporary / backup files
+# =========================
+*.tmp
+*.bak
+*.swp
+*~
+
+# =========================
+# OS-generated files
+# =========================
+Thumbs.db
+.DS_Store
